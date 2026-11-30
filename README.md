@@ -3,7 +3,7 @@
 시험 전에 급할 때 오는 곳. 한 단원씩 보고, 풀고, 채웁니다.
 
 - 페이지: https://scienceisjo.github.io/sci119/
-- 보기: [움직이는 개념](https://scienceisjo.github.io/moving-concepts/) — 그림이 움직이는 개념 카드
+- 보기: [애니메이션 단권화 총정리본](https://scienceisjo.github.io/moving-concepts/) — 그림이 움직이는 개념 카드
 - 풀기: [Handy Note](https://scienceisjo.github.io/note-check/) — 손글씨 노트에 섞인 틀린 설명 찾기 · OX퀴즈(중1 태양계 · 중2 세 단원)
 - 채우기: [빈칸 학습실](https://scienceisjo.github.io/recall/) — 손글씨 노트 빈칸 채우기
 
