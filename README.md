@@ -7,4 +7,4 @@
 - 풀기: [Handy Note](https://scienceisjo.github.io/note-check/) — 손글씨 노트에 섞인 틀린 설명 찾기 · OX퀴즈(중1 태양계 · 중2 세 단원)
 - 채우기: [빈칸 학습실](https://scienceisjo.github.io/recall/) — 손글씨 노트 빈칸 채우기
 
-이 페이지는 `moving-concepts` 저장소의 `_motion/src/hub.py` 로 만듭니다. `pdf/plant.pdf` 는 식물과 에너지 손글씨 단권화입니다.
+이 페이지는 `moving-concepts` 저장소의 `_motion/src/hub.py` 로 만듭니다. `pdf/plant.pdf` 는 식물과 에너지, `pdf/force.pdf` 는 중1 힘의 작용 손글씨 단권화입니다(힘의 작용 원본은 science-recall `원본/out/힘의작용/`).
