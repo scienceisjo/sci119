@@ -1,6 +1,6 @@
 # 과학 119 · 중1 · 중2 과학 복습
 
-시험 전에 급할 때 오는 곳. 한 단원씩 보고, 풀고, 채웁니다.
+배운 개념을 다시 볼 때 오는 곳. 한 단원씩 보고, 풀고, 채웁니다.
 
 - 페이지: https://scienceisjo.github.io/sci119/
 - 보기: [애니메이션 단권화 총정리본](https://scienceisjo.github.io/moving-concepts/) — 그림이 움직이는 개념 카드
